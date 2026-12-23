@@ -1,0 +1,6 @@
+body { margin: 0; font-family: Georgia, serif; background: #eef3ee; color: #24160f; }
+header { background: #3b2418; color: #fff; padding: 3rem 1.5rem; }
+main { max-width: 32rem; margin: auto; padding: 1.5rem; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; padding: 0.75rem 0; border-bottom: 1px solid #9bb09b; }
+button { background: #2f6b45; color: #fff; border: 0; padding: 0.75rem 1.25rem; cursor: pointer; }
